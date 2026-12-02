@@ -1,0 +1,8 @@
+{
+  "name": "osc-trainer-shared",
+  "version": "0.1.0",
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}
